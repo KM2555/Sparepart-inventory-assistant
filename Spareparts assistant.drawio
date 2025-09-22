@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Side-1" id="wkn7XjqW-eTt3oHdK2z-">
+    <mxGraphModel dx="1368" dy="726" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="q1OsmJzYnbSMd-e5e3va-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="156" y="150" as="targetPoint" />
+            <mxPoint x="86" y="150" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-1" value="start" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="120" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-3" target="q1OsmJzYnbSMd-e5e3va-15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="286" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-3" value="Print greeting" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="120" width="96" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-6" value="&quot;Which part do you need?&quot;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="566" y="110" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-8" target="q1OsmJzYnbSMd-e5e3va-13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="596" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-8" value="convert to lower case input for comparison" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="566" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-13" target="q1OsmJzYnbSMd-e5e3va-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-13" target="q1OsmJzYnbSMd-e5e3va-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-13" value="Check for special queries:&lt;br&gt;If input matches:&lt;br&gt;&quot;do you actually have any part?&quot;&lt;br&gt;&lt;br&gt;or &quot;is there anything in stock at all?&quot;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="566" y="420" width="120" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-15" target="q1OsmJzYnbSMd-e5e3va-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-15" value="&quot;Hej! Welcome to the spare parts inventory!&quot;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="110" width="146" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-18" target="q1OsmJzYnbSMd-e5e3va-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-18" value="Print initial question" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="426" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-27" target="q1OsmJzYnbSMd-e5e3va-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-27" value="If yes Print&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;answer and parts list&lt;/span&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="416" y="455" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-29" target="q1OsmJzYnbSMd-e5e3va-36">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="509.44000000000005" y="242.39999999999998" as="targetPoint" />
+            <mxPoint x="236" y="445" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="316" y="445" />
+              <mxPoint x="316" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-29" value="&quot;we have 3 parts&quot;&lt;div&gt;&lt;br&gt;&quot;List parts&quot;&lt;/div&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="445" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-32" target="q1OsmJzYnbSMd-e5e3va-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-32" target="q1OsmJzYnbSMd-e5e3va-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-32" value="If no compare input to each part in inventory" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="566" y="570" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-6" target="q1OsmJzYnbSMd-e5e3va-36">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="190" as="sourcePoint" />
+            <mxPoint x="670" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-36" target="q1OsmJzYnbSMd-e5e3va-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-36" value="User Input" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="586" y="210" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-39" target="q1OsmJzYnbSMd-e5e3va-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="144" as="targetPoint" />
+            <mxPoint x="810" y="450" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-39" value="if no match found Print no &quot;user input&quot; in inventory&quot; and return to initial question" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="700" y="560" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1OsmJzYnbSMd-e5e3va-44" target="q1OsmJzYnbSMd-e5e3va-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-44" value="If yes print&lt;br&gt;&quot;i&#39;ve got &quot;user input&quot; here for you :)&quot;" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="566" y="710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q1OsmJzYnbSMd-e5e3va-47" value="Exit program" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="566" y="810" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
